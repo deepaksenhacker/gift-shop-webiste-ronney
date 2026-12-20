@@ -1,0 +1,24 @@
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Products from "@/components/Products";
+import { Trust, Occasions, Colours, Steps, Craft, Faq, Cta, Footer } from "@/components/Sections";
+
+export default function Page() {
+  return (
+    <>
+      <Header />
+      <main className="overflow-x-hidden">
+        <Hero />
+        <Trust />
+        <Products />
+        <Occasions />
+        <Colours />
+        <Steps />
+        <Craft />
+        <Faq />
+        <Cta />
+      </main>
+      <Footer />
+    </>
+  );
+}
