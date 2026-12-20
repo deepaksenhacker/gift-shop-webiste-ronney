@@ -100,7 +100,7 @@ export function Steps() {
 
 export function Craft() {
   return (
-    <section className="bg-[#F6E6E3]">
+    <section id="craft" className="scroll-mt-20 bg-[#F6E6E3]">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 sm:px-8 md:grid-cols-2 lg:py-28">
         <motion.div {...fadeUp} className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-[28px]">
           <Image src="/images/craft-heart.jpg" alt="Chenille stems shaped into a heart on a wooden table" fill sizes="(min-width:768px) 40vw, 100vw" className="object-cover" />
