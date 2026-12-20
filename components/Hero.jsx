@@ -2,7 +2,7 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { SLIDES, wa, pLink, ring } from "@/lib/data";
+import { SLIDES, wa, imgLink, ring } from "@/lib/data";
 
 const DURATION = 5.5;
 const L = SLIDES.length;
@@ -29,7 +29,7 @@ export default function Hero() {
     return () => clearTimeout(t);
   }, [i, paused, reduce]);
 
-  const order = wa(`I want this - ${s.name}\nQuantity: 1\n${s.label}: ${s.option}${pLink(s.id, s.option)}`);
+  const order = wa(`I want this - ${s.name}\nQuantity: 1\n${s.label}: ${s.option}${imgLink(s.img)}`);
   const arrow = `grid h-11 w-11 place-items-center rounded-full border border-[#5E0B15]/30 text-[#5E0B15] transition-colors hover:bg-[#5E0B15] hover:text-[#FBF5EC] ${ring}`;
 
   return (

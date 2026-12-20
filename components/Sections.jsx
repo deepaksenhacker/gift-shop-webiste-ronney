@@ -2,7 +2,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
-import { OCCASIONS, PRODUCTS, FAQ, INSTAGRAM, wa, pLink, ring } from "@/lib/data";
+import { OCCASIONS, PRODUCTS, FAQ, INSTAGRAM, wa, imgLink, ring } from "@/lib/data";
 import { WaIcon } from "./Icons";
 
 const fadeUp = {
@@ -62,7 +62,7 @@ export function Colours() {
         <div className="flex gap-5 overflow-x-auto pb-4 [scrollbar-width:thin]">
           {eye.options.map((o, i) => (
             <motion.a key={o.label} {...fadeUp} transition={{ duration: 0.6, delay: i * 0.07 }}
-              href={wa(`I want this - ${eye.name}\nQuantity: 1\nColour: ${o.label}${pLink(eye.id, o.label)}`)} target="_blank" rel="noopener noreferrer"
+              href={wa(`I want this - ${eye.name}\nQuantity: 1\nColour: ${o.label}${imgLink(o.img)}`)} target="_blank" rel="noopener noreferrer"
               whileHover={{ y: -8 }} className={`group w-56 shrink-0 ${ring}`}>
               <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-2xl bg-white/60">
                 <Image src={o.img} alt={`${eye.name}, ${o.label}`} fill sizes="224px" className="object-cover transition-transform duration-700 group-hover:scale-105" />

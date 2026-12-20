@@ -2,7 +2,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
-import { PRODUCTS, wa, pLink, ring } from "@/lib/data";
+import { PRODUCTS, wa, imgLink, ring } from "@/lib/data";
 import { WaIcon } from "./Icons";
 
 function Stepper({ qty, setQty }) {
@@ -21,7 +21,7 @@ function Card({ p, index }) {
   const [qty, setQty] = useState(1);
   const opt = p.options[oi];
   const img = opt.img || p.img;
-  const href = wa(`I want this - ${p.name}\nQuantity: ${qty}\n${p.label}: ${opt.label}${pLink(p.id, opt.label)}`);
+  const href = wa(`I want this - ${p.name}\nQuantity: ${qty}\n${p.label}: ${opt.label}${imgLink(img)}`);
 
   return (
     <motion.article initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }}
